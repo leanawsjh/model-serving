@@ -7,6 +7,7 @@ from sklearn.metrics import accuracy_score, classification_report, f1_score, rec
 import mlflow
 
 class Mlmetaflow(FlowSpec):
+    """These are the parameters"""
     n_splits = Parameter("n_splits", default=5)
     n_estimators = Parameter("n_estimators", default=100)
     random_state = Parameter("random_state", default=42)
@@ -37,7 +38,7 @@ class Mlmetaflow(FlowSpec):
                                          )
             clf.fit(X_train, y_train)
 
-            # log model
+            # log model in model registry
             model_info = mlflow.sklearn.log_model(sk_model = clf, artifact_path= "breat_c",
                                                   registered_model_name="BreastCancerClassifier")
 
