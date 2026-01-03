@@ -1,0 +1,10 @@
+[MFLOG|0|2025-12-29T03:33:38.502736Z|runtime|bf07acc5-f4aa-4808-aeec-f4874f98190f]This is the end
+[MFLOG|0|2025-12-29T03:33:38.503099Z|runtime|f4885162-797c-4c9d-9bf4-224bebe93be2]              precision    recall  f1-score   support
+[MFLOG|0|2025-12-29T03:33:38.633959Z|runtime|ea0e542b-f621-40b1-af3d-7efbde2b1278]
+[MFLOG|0|2025-12-29T03:33:38.634140Z|runtime|85b15ee2-a72d-4eb3-81ed-a0ba4384ca68]           0       0.98      0.93      0.95        43
+[MFLOG|0|2025-12-29T03:33:38.634196Z|runtime|62e68c9b-9665-42e8-842f-3b6fa9265fdf]           1       0.96      0.99      0.97        71
+[MFLOG|0|2025-12-29T03:33:38.634243Z|runtime|0ff376b7-998f-4829-91cd-e15a76084949]
+[MFLOG|0|2025-12-29T03:33:38.634291Z|runtime|f74687ca-987b-4385-9a2f-08b62d6748d2]    accuracy                           0.96       114
+[MFLOG|0|2025-12-29T03:33:38.634330Z|runtime|39139891-e2b8-47eb-9896-7c55463189e0]   macro avg       0.97      0.96      0.96       114
+[MFLOG|0|2025-12-29T03:33:38.634364Z|runtime|5246d911-85b3-47e8-bc63-4b657c355a17]weighted avg       0.97      0.96      0.96       114
+[MFLOG|0|2025-12-29T03:33:38.634399Z|runtime|87350fc4-3c75-43ee-ac0e-ee31588bd5c5]

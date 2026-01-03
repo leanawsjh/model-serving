@@ -1,0 +1,46 @@
+[MFLOG|0|2025-12-09T15:34:10.122576Z|runtime|1aa0606e-8a6e-4414-bd41-562602d9ee37]2025/12/09 21:04:10 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-09T15:34:10.123580Z|runtime|0aab0a86-f0f6-4908-b1c6-b80df2fb03d4]2025/12/09 21:04:10 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-09T15:34:10.125635Z|runtime|7823fb95-cd6a-4b0a-9dd3-cb2fc0bf0426]2025/12/09 21:04:10 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-09T15:34:10.125715Z|runtime|9844882e-0a62-40ec-86fe-f2cef11e0b32]2025/12/09 21:04:10 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-09T15:34:10.173147Z|runtime|617a083e-1c29-4b81-a2cd-2de9494aec68]2025/12/09 21:04:10 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-09T15:34:10.173295Z|runtime|5d2656c0-37aa-4b15-858a-e422ceb7b875]2025/12/09 21:04:10 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-09T15:34:10.663971Z|runtime|0e5a3702-a7b3-46ae-8153-5668f3c34b19]<flow Mlflowmeta step train> failed:
+[MFLOG|0|2025-12-09T15:34:10.677235Z|runtime|cb541094-a0ad-496a-b41d-986c7adb6121]    Internal error
+[MFLOG|0|2025-12-09T15:34:10.679673Z|runtime|b1676e77-aaf8-48c3-bc62-b0f4a688afff]Traceback (most recent call last):
+[MFLOG|0|2025-12-09T15:34:10.679787Z|runtime|15ab2daf-9d9b-4076-af05-41ddad61d89a]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli.py", line 727, in main
+[MFLOG|0|2025-12-09T15:34:10.679849Z|runtime|0b9a01a1-1660-4865-a5bd-32c16cf420f3]    start(auto_envvar_prefix="METAFLOW", obj=state)
+[MFLOG|0|2025-12-09T15:34:10.679903Z|runtime|1bf0d693-91d2-4d8a-9185-23cf324ff465]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 829, in __call__
+[MFLOG|0|2025-12-09T15:34:10.679945Z|runtime|a101c7aa-b9d5-4903-b9d4-8823b45ac918]    return self.main(args, kwargs)
+[MFLOG|0|2025-12-09T15:34:11.051969Z|runtime|694e66d3-fb3c-42db-b176-a02be2a4c1b2]           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.052145Z|runtime|7a0f7684-afcf-4b34-a19c-526365604215]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 782, in main
+[MFLOG|0|2025-12-09T15:34:11.052196Z|runtime|ab514c15-3956-4c40-8586-7ea248fe9aa0]    rv = self.invoke(ctx)
+[MFLOG|0|2025-12-09T15:34:11.052234Z|runtime|b826114e-6c17-4ddc-bdc6-bebe89360f7f]         ^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.052279Z|runtime|b14b2078-65de-4dad-ba77-3a05419d0013]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/utils.py", line 69, in invoke
+[MFLOG|0|2025-12-09T15:34:11.052313Z|runtime|330cd80c-5102-47cc-8285-0aadc3355792]    return _process_result(sub_ctx.command.invoke(sub_ctx))
+[MFLOG|0|2025-12-09T15:34:11.052345Z|runtime|827525a2-b562-4981-95ca-547b5b704155]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.052381Z|runtime|b5219c7e-f1ac-40f0-9447-352cad321b6b]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 1066, in invoke
+[MFLOG|0|2025-12-09T15:34:11.052412Z|runtime|c53b9347-a8da-4580-a87c-51b328fcda78]    return ctx.invoke(self.callback, ctx.params)
+[MFLOG|0|2025-12-09T15:34:11.052445Z|runtime|72597c73-95dc-4da2-aef2-28e603927af2]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.052487Z|runtime|d4385c66-9b74-442c-8fe8-42048e7d67ff]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 610, in invoke
+[MFLOG|0|2025-12-09T15:34:11.052521Z|runtime|d7a375c8-19b3-4876-816e-d575cef1a08f]    return callback(args, kwargs)
+[MFLOG|0|2025-12-09T15:34:11.052554Z|runtime|2211349e-2875-4755-9498-1da793bfd2f8]           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.052584Z|runtime|6409f668-5e04-435f-a805-1531e6073399]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/tracing/__init__.py", line 27, in wrapper_func
+[MFLOG|0|2025-12-09T15:34:11.052616Z|runtime|52b14693-a519-4a43-af99-087c55754c59]    return func(args, kwargs)
+[MFLOG|0|2025-12-09T15:34:11.052647Z|runtime|430e2982-2f66-4041-a25b-0a020729eb66]           ^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.052678Z|runtime|6f31e3e6-2b91-4510-85a4-109b04bce8ee]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/decorators.py", line 21, in new_func
+[MFLOG|0|2025-12-09T15:34:11.052707Z|runtime|363cff69-6569-4d26-88bd-2a8046c0ef3c]    return f(get_current_context(), args, kwargs)
+[MFLOG|0|2025-12-09T15:34:11.052735Z|runtime|542b9f18-c2c0-4313-b8db-31e7a89bfeb7]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.052765Z|runtime|519dc656-e5fd-47d5-b0ef-db62813d079c]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/step_cmd.py", line 171, in step
+[MFLOG|0|2025-12-09T15:34:11.052799Z|runtime|78a24b70-abcd-47da-9c7f-cab0065a60b2]    task.run_step(
+[MFLOG|0|2025-12-09T15:34:11.052839Z|runtime|f809a8c9-ae2f-4d08-beaa-29c04896e246]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 899, in run_step
+[MFLOG|0|2025-12-09T15:34:11.052871Z|runtime|83a85fe1-cd1a-4920-b554-d5030eb0eae4]    self._exec_step_function(step_func, orig_step_func)
+[MFLOG|0|2025-12-09T15:34:11.052904Z|runtime|214013f2-2130-47fe-8003-779e52bfd9d2]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 147, in _exec_step_function
+[MFLOG|0|2025-12-09T15:34:11.052936Z|runtime|e74eea51-261c-4b0b-ad37-83b3ddefe7bf]    raise raised_exception
+[MFLOG|0|2025-12-09T15:34:11.052964Z|runtime|e40ae52f-1e39-4e40-86ee-94d63c4d8f91]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 113, in _exec_step_function
+[MFLOG|0|2025-12-09T15:34:11.052995Z|runtime|95310eaa-8f7a-4857-bd25-a0410083df3e]    step_function()
+[MFLOG|0|2025-12-09T15:34:11.053029Z|runtime|dce47f44-3ea0-47a1-8287-8613ba470a42]  File "/Users/javedhassansabu/projects/hcl/ml_metaflow/mlflow_models.py", line 53, in train
+[MFLOG|0|2025-12-09T15:34:11.053060Z|runtime|e93d3e32-bbca-4006-89ed-6430b4eb6f72]    self.clafrr = report
+[MFLOG|0|2025-12-09T15:34:11.053095Z|runtime|ad6b7acd-96f4-43cd-9ca5-4e1ca547a35e]                  ^^^^^^
+[MFLOG|0|2025-12-09T15:34:11.053124Z|runtime|dbbf724d-030e-4116-b44e-bf5cc3cf93e3]NameError: name 'report' is not defined. Did you mean: 'repr'?
+[MFLOG|0|2025-12-09T15:34:11.053158Z|runtime|4a56f680-7575-4126-9582-5008216710de]
+[MFLOG|0|2025-12-09T15:34:11.053551Z|runtime|e873fad9-da50-4d75-8f03-b77f655c8b50]Task failed.

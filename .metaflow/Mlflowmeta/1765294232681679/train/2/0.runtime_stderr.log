@@ -1,0 +1,87 @@
+[MFLOG|0|2025-12-09T15:30:39.800595Z|runtime|22362df1-772b-45af-a557-3743c63e6329]2025/12/09 21:00:39 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-09T15:30:39.809146Z|runtime|91aa6e33-ad5a-41f7-9e78-b9961c48ede6]2025/12/09 21:00:39 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-09T15:30:39.817079Z|runtime|835115ee-f045-4214-96c2-2b2f3f0a7d92]2025/12/09 21:00:39 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-09T15:30:39.817197Z|runtime|a8a50bec-1fdc-49d7-92f2-cd56185e0b0b]2025/12/09 21:00:39 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-09T15:30:39.930402Z|runtime|caad3e4a-bd10-4511-b9f9-78ee6daf052c]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade  -> 451aebb31d03, add metric step
+[MFLOG|0|2025-12-09T15:30:39.942530Z|runtime|d950318c-b329-4fb1-b2f4-8d607c25b231]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+[MFLOG|0|2025-12-09T15:30:39.946398Z|runtime|702657f9-9fdc-423e-83e0-a1ec9bc1a8b5]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+[MFLOG|0|2025-12-09T15:30:39.955664Z|runtime|790fb759-3c8e-4e12-b485-52eaa7202597]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+[MFLOG|0|2025-12-09T15:30:39.957808Z|runtime|b3998fd0-5ea4-475f-8d10-0a8e2e481a6c]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+[MFLOG|0|2025-12-09T15:30:39.964642Z|runtime|ffb2c041-bbc6-48eb-bb34-be4a142718a0]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+[MFLOG|0|2025-12-09T15:30:39.971822Z|runtime|b569764c-a498-4db0-a30a-c6ace82f176a]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+[MFLOG|0|2025-12-09T15:30:39.975737Z|runtime|de88dbb4-4e04-4007-8a30-530a9d228139]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+[MFLOG|0|2025-12-09T15:30:39.984346Z|runtime|a6c8a21e-626f-4941-a8bc-d6c9142324a4]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+[MFLOG|0|2025-12-09T15:30:39.985076Z|runtime|14e7497b-0e45-4c63-99f2-9c0522a1f1b2]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+[MFLOG|0|2025-12-09T15:30:39.987182Z|runtime|ec0447a5-9faf-4a8f-9eac-5c9fb3456f61]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+[MFLOG|0|2025-12-09T15:30:39.989400Z|runtime|3a1e5b2d-b71a-4a9b-aac5-e1297f30cada]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+[MFLOG|0|2025-12-09T15:30:39.991393Z|runtime|5f80f6a3-ea6f-4342-9280-cca9035f4aea]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+[MFLOG|0|2025-12-09T15:30:39.998308Z|runtime|440a77ea-6a6f-44e7-ae02-06dcf735b942]2025/12/09 21:00:39 INFO alembic.runtime.migration: Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+[MFLOG|0|2025-12-09T15:30:40.013850Z|runtime|e763914d-1773-43fa-b106-359bf9a878f3]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+[MFLOG|0|2025-12-09T15:30:40.014523Z|runtime|c3d1419d-948c-4c44-a634-e2a47de9c257]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+[MFLOG|0|2025-12-09T15:30:40.017763Z|runtime|7971b04b-beca-4f70-b321-f904030e2080]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+[MFLOG|0|2025-12-09T15:30:40.019455Z|runtime|7956c8b6-a941-49ea-9959-fdebbb3f9a06]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+[MFLOG|0|2025-12-09T15:30:40.029004Z|runtime|6a36683d-37c9-4b50-adfc-ebadccf79380]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+[MFLOG|0|2025-12-09T15:30:40.031834Z|runtime|e974a47a-4545-4556-9098-c24eb1f2a865]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+[MFLOG|0|2025-12-09T15:30:40.033662Z|runtime|1e8f7534-fe74-4867-8a13-5ce60fd456c5]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+[MFLOG|0|2025-12-09T15:30:40.041169Z|runtime|5a675295-b964-4cce-873f-8e8dbce6b363]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+[MFLOG|0|2025-12-09T15:30:40.049648Z|runtime|66e495d4-3329-4ef5-b991-8fefc0f0db83]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+[MFLOG|0|2025-12-09T15:30:40.051426Z|runtime|7d3634f1-14f9-498a-99d0-7c084a63f776]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+[MFLOG|0|2025-12-09T15:30:40.058014Z|runtime|e4732b6c-5c65-494a-bfeb-dd39a73fe6fe]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+[MFLOG|0|2025-12-09T15:30:40.073459Z|runtime|f4ea35fc-6c3f-4e2f-b813-b93d136ef35c]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+[MFLOG|0|2025-12-09T15:30:40.074217Z|runtime|65d3bb69-eff8-466b-9868-16dd48396081]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+[MFLOG|0|2025-12-09T15:30:40.082540Z|runtime|e95278c8-24d6-429b-b733-43c0ede1b443]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+[MFLOG|0|2025-12-09T15:30:40.090707Z|runtime|1c1dc62e-e30b-48d5-bd08-eb64dc9bed83]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+[MFLOG|0|2025-12-09T15:30:40.097420Z|runtime|32161748-e5ed-4838-b57e-0f63f0173174]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+[MFLOG|0|2025-12-09T15:30:40.099485Z|runtime|2b120261-a685-4493-b895-4d656944e87d]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+[MFLOG|0|2025-12-09T15:30:40.109270Z|runtime|108e6a6e-5e50-4868-a901-73111107da5b]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+[MFLOG|0|2025-12-09T15:30:40.113723Z|runtime|836e815e-7792-499c-a933-e3aeea6ada2d]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+[MFLOG|0|2025-12-09T15:30:40.174691Z|runtime|a8868715-95cf-4f71-92ec-daca3cf6233b]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+[MFLOG|0|2025-12-09T15:30:40.180799Z|runtime|f064638f-9cb0-4f94-aba1-49589c641610]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+[MFLOG|0|2025-12-09T15:30:40.184193Z|runtime|8137a394-b92a-44ec-9a35-a103021e6242]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+[MFLOG|0|2025-12-09T15:30:40.191547Z|runtime|2746a3a8-bd6d-4344-86c3-46379aab740b]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+[MFLOG|0|2025-12-09T15:30:40.195677Z|runtime|d3af9df3-a337-4db8-84fc-cda957b63073]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+[MFLOG|0|2025-12-09T15:30:40.211771Z|runtime|0dbcb121-185f-4eeb-90dd-af368b74b3a3]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+[MFLOG|0|2025-12-09T15:30:40.214406Z|runtime|58af11fa-4a34-46c6-bea6-1d0475d3b810]2025/12/09 21:00:40 INFO alembic.runtime.migration: Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+[MFLOG|0|2025-12-09T15:30:40.228716Z|runtime|0c0e1f70-5580-43d6-91d5-a704a7db39fb]2025/12/09 21:00:40 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-09T15:30:40.228793Z|runtime|30a0255c-7a65-4878-8ba7-ca544a1121a8]2025/12/09 21:00:40 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-09T15:30:40.236023Z|runtime|22d7205c-bc77-4112-9c0b-2592f48e1118]2025/12/09 21:00:40 INFO mlflow.tracking.fluent: Experiment with name 'wine_rf_experiments' does not exist. Creating a new experiment.
+[MFLOG|0|2025-12-09T15:30:40.763393Z|runtime|35b78ce7-d7de-400f-af8f-e99ad543d621]<flow Mlflowmeta step train> failed:
+[MFLOG|0|2025-12-09T15:30:40.771577Z|runtime|328bd481-a345-4df5-8070-f90e00bc99f6]    Internal error
+[MFLOG|0|2025-12-09T15:30:40.774887Z|runtime|1abe16ec-b6f8-4e58-b148-bd8519549e6e]Traceback (most recent call last):
+[MFLOG|0|2025-12-09T15:30:40.774988Z|runtime|8e1719e3-7690-4930-968d-c371ab6b7fec]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli.py", line 727, in main
+[MFLOG|0|2025-12-09T15:30:40.775045Z|runtime|8ed89cce-566f-433f-a458-008c37963330]    start(auto_envvar_prefix="METAFLOW", obj=state)
+[MFLOG|0|2025-12-09T15:30:40.775088Z|runtime|c620af21-685f-4452-af47-94e2e58efa9d]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 829, in __call__
+[MFLOG|0|2025-12-09T15:30:40.775129Z|runtime|08261349-e7fc-4556-b7c4-bd81a52ff256]    return self.main(args, kwargs)
+[MFLOG|0|2025-12-09T15:30:41.147928Z|runtime|71f78f0f-6a8a-425b-b266-f81505653101]           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.148150Z|runtime|649c4081-926f-455b-8a4e-40f61cde875c]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 782, in main
+[MFLOG|0|2025-12-09T15:30:41.148202Z|runtime|31defc37-db24-4b42-9691-ae4ec332fa62]    rv = self.invoke(ctx)
+[MFLOG|0|2025-12-09T15:30:41.148239Z|runtime|6c90e2c7-fcda-4e00-a796-628fc02e5d43]         ^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.148276Z|runtime|ab8c0094-49a2-4d80-8534-9de54f15b126]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/utils.py", line 69, in invoke
+[MFLOG|0|2025-12-09T15:30:41.148311Z|runtime|812b58c4-09bf-43d0-a7a7-c9422a9338aa]    return _process_result(sub_ctx.command.invoke(sub_ctx))
+[MFLOG|0|2025-12-09T15:30:41.148347Z|runtime|ee0db221-9fac-46df-a27a-669e93b89ad7]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.148379Z|runtime|8b8cb144-f181-41e0-8be8-ea7b84178406]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 1066, in invoke
+[MFLOG|0|2025-12-09T15:30:41.148410Z|runtime|6cab510b-88ec-48ea-b510-3a848a36e1dd]    return ctx.invoke(self.callback, ctx.params)
+[MFLOG|0|2025-12-09T15:30:41.148443Z|runtime|6cd8a1d2-1d5e-4671-b29e-41f0092fa289]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.148472Z|runtime|48289d1b-e275-4146-aafc-6963b5245249]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 610, in invoke
+[MFLOG|0|2025-12-09T15:30:41.148503Z|runtime|6fdb617f-a159-4a24-bf61-7d95a1a01f3e]    return callback(args, kwargs)
+[MFLOG|0|2025-12-09T15:30:41.148532Z|runtime|ae743c7f-2e7d-430f-94e2-5d61a3d1d356]           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.148568Z|runtime|b337e8c3-a43d-4488-bfc9-3c7639877253]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/tracing/__init__.py", line 27, in wrapper_func
+[MFLOG|0|2025-12-09T15:30:41.148598Z|runtime|eed06fd9-be38-4b92-8626-22ae497d6201]    return func(args, kwargs)
+[MFLOG|0|2025-12-09T15:30:41.148631Z|runtime|ff9503f5-a8c1-47a5-a8b6-b873cfd638de]           ^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.148661Z|runtime|59667036-4466-486d-a10e-a6bcd483450a]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/decorators.py", line 21, in new_func
+[MFLOG|0|2025-12-09T15:30:41.148690Z|runtime|d5382707-9009-4ec0-9e15-3b886a5a2800]    return f(get_current_context(), args, kwargs)
+[MFLOG|0|2025-12-09T15:30:41.148719Z|runtime|f4de846c-a71a-4b13-842e-d57bb88483ab]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.148749Z|runtime|ba774830-9af0-43af-8d00-3e9d946c39b6]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/step_cmd.py", line 171, in step
+[MFLOG|0|2025-12-09T15:30:41.148779Z|runtime|db9d0f8b-0cd7-42ba-a6e4-fe2993d0c0ec]    task.run_step(
+[MFLOG|0|2025-12-09T15:30:41.148808Z|runtime|df867dd5-c70f-4f94-9830-f8cd808e0010]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 899, in run_step
+[MFLOG|0|2025-12-09T15:30:41.148841Z|runtime|3fa9df9e-b101-48f5-8f4b-4965572a68b7]    self._exec_step_function(step_func, orig_step_func)
+[MFLOG|0|2025-12-09T15:30:41.148873Z|runtime|a010bc25-fb4a-4f83-bd50-cc8e099d172e]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 147, in _exec_step_function
+[MFLOG|0|2025-12-09T15:30:41.148902Z|runtime|eb9b8cab-9dad-43bd-9a8b-15869b4eb972]    raise raised_exception
+[MFLOG|0|2025-12-09T15:30:41.148931Z|runtime|f0697fe2-0004-4633-9737-5be338e0cd2f]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 113, in _exec_step_function
+[MFLOG|0|2025-12-09T15:30:41.148967Z|runtime|1b47a515-f4d0-4067-b3d9-57519016c99c]    step_function()
+[MFLOG|0|2025-12-09T15:30:41.148996Z|runtime|b5940c11-915b-402f-84df-f5530aa8c3bb]  File "/Users/javedhassansabu/projects/hcl/ml_metaflow/mlflow_models.py", line 40, in train
+[MFLOG|0|2025-12-09T15:30:41.149026Z|runtime|987ef555-654f-40c5-b46b-d1495f401417]    for k, v in clas_report.items():
+[MFLOG|0|2025-12-09T15:30:41.149055Z|runtime|8e12b0de-569c-486c-91f3-fe9a931cf5bd]                ^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:30:41.149083Z|runtime|b3aa7313-5d86-4466-a170-982a2f9b97f4]AttributeError: 'str' object has no attribute 'items'
+[MFLOG|0|2025-12-09T15:30:41.149112Z|runtime|fc9fac9c-95fe-4d97-bf7d-81bcb7bec86d]
+[MFLOG|0|2025-12-09T15:30:41.149524Z|runtime|91cbcdab-810b-4294-b4d7-00b059043244]Task failed.

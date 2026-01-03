@@ -1,0 +1,15 @@
+[MFLOG|0|2025-12-29T03:58:42.956445Z|runtime|ff978984-721a-4d65-9b6c-81a832b25664]2025/12/29 09:28:42 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-29T03:58:42.957390Z|runtime|e08bf4f2-15ba-49e7-9b5f-febba97ff0c0]2025/12/29 09:28:42 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-29T03:58:42.959056Z|runtime|fcc66ec3-4870-4b6b-a45a-a502c874b2f1]2025/12/29 09:28:42 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:58:42.959179Z|runtime|bf68b2bc-f366-4bb3-a3ac-bb6fafb2d165]2025/12/29 09:28:42 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:58:43.002760Z|runtime|c59052d4-53ae-4add-8568-1562c55325fd]2025/12/29 09:28:43 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:58:43.002893Z|runtime|b727070d-817d-44ce-a8e3-89b7e14d8f59]2025/12/29 09:28:43 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:58:43.009891Z|runtime|55c010dd-7d5d-4689-99f9-123ffd0929d4]2025/12/29 09:28:43 INFO mlflow.tracking.fluent: Experiment with name 'Breat_c' does not exist. Creating a new experiment.
+[MFLOG|0|2025-12-29T03:58:43.596240Z|runtime|4ac14f43-47a3-4374-abf2-cf5ced4d9f76]2025/12/29 09:28:43 WARNING mlflow.models.model: `artifact_path` is deprecated. Please use `name` instead.
+[MFLOG|0|2025-12-29T03:58:46.404341Z|runtime|f68bba4e-7276-4276-ad07-7be92d4f55f6]2025/12/29 09:28:46 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+[MFLOG|0|2025-12-29T03:58:46.440025Z|runtime|9a9d6437-9bdc-4b3d-8bc9-f909904ad23a]2025/12/29 09:28:46 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-29T03:58:46.440548Z|runtime|f09b2c73-2b5e-4f58-abed-058d0070cd7a]2025/12/29 09:28:46 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-29T03:58:46.442793Z|runtime|bf96a3ac-8628-463d-a136-41e37b4e8556]2025/12/29 09:28:46 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:58:46.442900Z|runtime|ea58f3ce-4db0-4ee1-95d5-c001999a6ea7]2025/12/29 09:28:46 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:58:46.466710Z|runtime|e11ba32c-256c-4966-8aa4-9b9ba47f29a2]Registered model 'BreastCancerClassifier' already exists. Creating a new version of this model...
+[MFLOG|0|2025-12-29T03:58:46.473924Z|runtime|5aca591e-7de5-4ec4-8f74-5d657e21917e]Created version '4' of model 'BreastCancerClassifier'.

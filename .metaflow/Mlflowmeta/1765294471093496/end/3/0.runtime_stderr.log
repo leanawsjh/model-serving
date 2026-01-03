@@ -1,0 +1,42 @@
+[MFLOG|0|2025-12-09T15:34:38.346487Z|runtime|2b1b0902-4485-4fa1-9020-3a080b8acd6f]<flow Mlflowmeta step end> failed:
+[MFLOG|0|2025-12-09T15:34:38.354890Z|runtime|994ae3a2-4458-4142-8831-723af5397a6c]    Internal error
+[MFLOG|0|2025-12-09T15:34:38.358172Z|runtime|e3b4df6c-864e-4b6e-884a-00c2abbb8ee0]Traceback (most recent call last):
+[MFLOG|0|2025-12-09T15:34:38.358296Z|runtime|b100d508-f51c-4f7a-8d86-e5bb2e3d10da]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli.py", line 727, in main
+[MFLOG|0|2025-12-09T15:34:38.358358Z|runtime|6245a068-5deb-48c4-8cc3-1d9e7ed73fe6]    start(auto_envvar_prefix="METAFLOW", obj=state)
+[MFLOG|0|2025-12-09T15:34:38.358409Z|runtime|8a8deef7-dce2-4e8b-80c5-6fe434fa34ce]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 829, in __call__
+[MFLOG|0|2025-12-09T15:34:38.358478Z|runtime|551f1f77-5a66-4cea-b3c1-ab984abc0d58]    return self.main(args, kwargs)
+[MFLOG|0|2025-12-09T15:34:38.544714Z|runtime|7fcd12bf-aa13-4038-bbff-6b2a8d3e615c]           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.544934Z|runtime|da4322ae-2fb8-4a0e-bb42-b323e31aad0f]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 782, in main
+[MFLOG|0|2025-12-09T15:34:38.544990Z|runtime|e53faedf-eed5-4c43-ae07-da580994aba8]    rv = self.invoke(ctx)
+[MFLOG|0|2025-12-09T15:34:38.545034Z|runtime|5a03ad15-ca8d-460f-9769-dbbe9e7e9aa6]         ^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.545074Z|runtime|a46f8756-4164-47e6-9d75-d43577514291]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/utils.py", line 69, in invoke
+[MFLOG|0|2025-12-09T15:34:38.545106Z|runtime|cf020ad0-af1d-4fe3-ac47-4d633147b561]    return _process_result(sub_ctx.command.invoke(sub_ctx))
+[MFLOG|0|2025-12-09T15:34:38.545141Z|runtime|10c4d3be-6422-4996-8c58-c3ce879a7c89]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.545175Z|runtime|cddce040-df5d-4397-9ec3-335ac874c00b]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 1066, in invoke
+[MFLOG|0|2025-12-09T15:34:38.545207Z|runtime|5a662175-f835-4a57-b46f-b2d4693a502c]    return ctx.invoke(self.callback, ctx.params)
+[MFLOG|0|2025-12-09T15:34:38.545252Z|runtime|453d150a-f09b-401d-99de-249453b9573d]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.545283Z|runtime|4a3db2bd-04f9-4714-a7b0-efe66fe75f7c]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 610, in invoke
+[MFLOG|0|2025-12-09T15:34:38.545311Z|runtime|4ab7fa23-cd76-4393-93ab-2efa0b11ad10]    return callback(args, kwargs)
+[MFLOG|0|2025-12-09T15:34:38.545342Z|runtime|849cbc74-6346-4cf7-87c7-3f3e9bc9ecf9]           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.545371Z|runtime|34af53cd-dff7-4971-a8ff-e88dc7fafcfa]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/tracing/__init__.py", line 27, in wrapper_func
+[MFLOG|0|2025-12-09T15:34:38.545401Z|runtime|3a4615f6-7363-49fd-98d5-3151ff53f6e9]    return func(args, kwargs)
+[MFLOG|0|2025-12-09T15:34:38.545438Z|runtime|3cdecace-6453-4ed5-9800-6831fa95de8e]           ^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.545469Z|runtime|1e8a6533-d59a-4a72-b068-8e34512c465f]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/decorators.py", line 21, in new_func
+[MFLOG|0|2025-12-09T15:34:38.545508Z|runtime|4c61ffd0-5627-46dd-b823-e8f003bb223c]    return f(get_current_context(), args, kwargs)
+[MFLOG|0|2025-12-09T15:34:38.545549Z|runtime|704a7ab4-2ce5-46c0-9390-fef0e28ec3be]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.545579Z|runtime|4a8823e3-1cf4-416e-864f-c70fa160fdc4]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/step_cmd.py", line 171, in step
+[MFLOG|0|2025-12-09T15:34:38.545609Z|runtime|851d8ac2-9640-4116-9658-cbe68fb76818]    task.run_step(
+[MFLOG|0|2025-12-09T15:34:38.545637Z|runtime|ee70b96b-2f37-49da-96b9-c2773fe5912f]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 899, in run_step
+[MFLOG|0|2025-12-09T15:34:38.545673Z|runtime|0b20e824-b15c-4e64-a212-61d567c2019f]    self._exec_step_function(step_func, orig_step_func)
+[MFLOG|0|2025-12-09T15:34:38.545710Z|runtime|710a70d1-59d5-43cd-944e-34338226cecb]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 147, in _exec_step_function
+[MFLOG|0|2025-12-09T15:34:38.545741Z|runtime|c03c9771-bada-4d0a-aed9-aee4ade679a8]    raise raised_exception
+[MFLOG|0|2025-12-09T15:34:38.545775Z|runtime|113afc06-1949-404e-8140-194ba34a5c1d]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 113, in _exec_step_function
+[MFLOG|0|2025-12-09T15:34:38.545805Z|runtime|93038eeb-f4b5-405e-913b-c83b9d8c9cdf]    step_function()
+[MFLOG|0|2025-12-09T15:34:38.545834Z|runtime|8786ae58-4f6b-4fda-93ff-25b4bc3af657]  File "/Users/javedhassansabu/projects/hcl/ml_metaflow/mlflow_models.py", line 59, in end
+[MFLOG|0|2025-12-09T15:34:38.545868Z|runtime|a7ed2f03-ddaa-46a6-901d-7e5797e7aac0]    print("classification report:", self.clafrr)
+[MFLOG|0|2025-12-09T15:34:38.545901Z|runtime|72b207e9-cc00-4bbc-8bad-56250568b0ae]                                    ^^^^^^^^^^^
+[MFLOG|0|2025-12-09T15:34:38.545944Z|runtime|8f14d912-9097-45e5-9afd-0afb1f8572db]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/flowspec.py", line 599, in __getattr__
+[MFLOG|0|2025-12-09T15:34:38.545973Z|runtime|e536d05e-760e-46ad-9a8c-29d382f2f80a]    raise AttributeError("Flow %s has no attribute '%s'" % (self.name, name))
+[MFLOG|0|2025-12-09T15:34:38.546004Z|runtime|cc5eb2e4-b77d-4049-9e8c-3b248693b39a]AttributeError: Flow Mlflowmeta has no attribute 'clafrr'
+[MFLOG|0|2025-12-09T15:34:38.546038Z|runtime|423e4fef-6da7-4867-8741-67937ea87c02]
+[MFLOG|0|2025-12-09T15:34:38.546567Z|runtime|e2c1bd8b-c0b6-4b61-9a7d-f0cc0a69580e]Task failed.

@@ -1,0 +1,64 @@
+[MFLOG|0|2025-12-29T03:53:37.780639Z|runtime|d5550c58-1505-4abd-a0bf-41aa92835278]2025/12/29 09:23:37 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-29T03:53:37.781852Z|runtime|5dc70d4e-b902-43a3-bc09-19218fa716fb]2025/12/29 09:23:37 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-29T03:53:37.784047Z|runtime|f6c97e76-31c3-47e7-a28d-b6d8d9cc1cae]2025/12/29 09:23:37 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:53:37.784170Z|runtime|05a267b3-7acb-4d68-b798-519f5ef8d0dd]2025/12/29 09:23:37 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:53:37.829454Z|runtime|e25aa98c-6f71-4b42-9b79-d8674083515c]2025/12/29 09:23:37 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:53:37.829575Z|runtime|59b2ef55-32c5-4430-ac90-06c4e0010eac]2025/12/29 09:23:37 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:53:38.408779Z|runtime|a7830fde-4558-4809-b293-e3819d1b1385]2025/12/29 09:23:38 WARNING mlflow.models.model: `artifact_path` is deprecated. Please use `name` instead.
+[MFLOG|0|2025-12-29T03:53:41.104523Z|runtime|53a5d29a-e4cf-4c94-924d-b242acda2a8f]2025/12/29 09:23:41 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+[MFLOG|0|2025-12-29T03:53:41.127496Z|runtime|a2221293-c81f-4dd1-8bba-e9e6107ff335]2025/12/29 09:23:41 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-29T03:53:41.127919Z|runtime|3c18480c-b225-4a23-90d9-309306f806ea]2025/12/29 09:23:41 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-29T03:53:41.129172Z|runtime|c363e298-926e-4bde-8dc6-25f15bca2aa8]2025/12/29 09:23:41 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:53:41.129237Z|runtime|f3e6c557-24ec-43ea-97c1-62ff4ea0f1fd]2025/12/29 09:23:41 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:53:41.149585Z|runtime|c9b0c581-94f0-4ebd-990e-ca7fe1a71805]Registered model 'BreastCancerClassifier' already exists. Creating a new version of this model...
+[MFLOG|0|2025-12-29T03:53:41.155975Z|runtime|a011e61c-ec07-4bd2-be9c-3f28f3982277]Created version '2' of model 'BreastCancerClassifier'.
+[MFLOG|0|2025-12-29T03:53:41.192363Z|runtime|10a78303-008c-4453-bbf2-114d224fa47f]<flow Mlmetaflow step train> failed:
+[MFLOG|0|2025-12-29T03:53:41.202471Z|runtime|f206f73f-3ead-4de1-bc74-b87baea0e5bc]    Internal error
+[MFLOG|0|2025-12-29T03:53:41.205633Z|runtime|f39a81b3-155d-43ce-9bb6-1e9fc7da8917]Traceback (most recent call last):
+[MFLOG|0|2025-12-29T03:53:41.205707Z|runtime|e295e640-55e2-4e89-af6c-91c68a136e9a]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli.py", line 727, in main
+[MFLOG|0|2025-12-29T03:53:41.205755Z|runtime|34b44d8e-d65b-4baf-b77f-61cc280449e7]    start(auto_envvar_prefix="METAFLOW", obj=state)
+[MFLOG|0|2025-12-29T03:53:41.205798Z|runtime|ae599806-6ebd-4564-850f-3f5ca9add8d0]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 829, in __call__
+[MFLOG|0|2025-12-29T03:53:41.205838Z|runtime|8694ebe4-d908-400e-b2c4-2867c0149ea6]    return self.main(args, kwargs)
+[MFLOG|0|2025-12-29T03:53:41.573891Z|runtime|2c0ce446-6176-41f6-b66f-81678c12cf6b]           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.574089Z|runtime|317bc6f4-7ed8-4cf0-96a3-1ff7579eae9f]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 782, in main
+[MFLOG|0|2025-12-29T03:53:41.574148Z|runtime|d4c803ff-84ef-4a4a-958a-ff9c4cd32a64]    rv = self.invoke(ctx)
+[MFLOG|0|2025-12-29T03:53:41.574190Z|runtime|d2fabe3b-55f1-4b93-97cd-f00209d3e399]         ^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.574228Z|runtime|002ad029-a8ad-4001-ba3c-7408cfe66c29]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/utils.py", line 69, in invoke
+[MFLOG|0|2025-12-29T03:53:41.574269Z|runtime|75442e79-e4c1-4da4-b62a-5ef2d822c564]    return _process_result(sub_ctx.command.invoke(sub_ctx))
+[MFLOG|0|2025-12-29T03:53:41.574305Z|runtime|b4aeabc4-b33e-48ea-b38e-a7581dac30d0]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.574339Z|runtime|3ed54a2f-dbda-424b-9318-cf98824b8e5f]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 1066, in invoke
+[MFLOG|0|2025-12-29T03:53:41.574375Z|runtime|9c983edd-ee76-4dcb-8d92-fb64e97bc79b]    return ctx.invoke(self.callback, ctx.params)
+[MFLOG|0|2025-12-29T03:53:41.574409Z|runtime|ef1b4465-f06b-492c-af28-b9b2a445184d]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.574442Z|runtime|6ccc56e7-e464-4221-b9b3-404d2830e59e]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/core.py", line 610, in invoke
+[MFLOG|0|2025-12-29T03:53:41.574477Z|runtime|092d6c01-52b2-431b-bd1f-13ab508be0a3]    return callback(args, kwargs)
+[MFLOG|0|2025-12-29T03:53:41.574512Z|runtime|d9c23451-2259-4ce5-b385-67bfe1fbc652]           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.574544Z|runtime|8ad74629-b857-424a-867e-b71471bfafd8]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/tracing/__init__.py", line 27, in wrapper_func
+[MFLOG|0|2025-12-29T03:53:41.574579Z|runtime|ef2c33b8-2ec6-479a-a77a-869c5ad0696b]    return func(args, kwargs)
+[MFLOG|0|2025-12-29T03:53:41.574611Z|runtime|af67cdc7-794a-4629-b579-6ea0bab005ea]           ^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.574642Z|runtime|e17c6d13-3f19-4223-bb42-2410f0b85524]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/_vendor/click/decorators.py", line 21, in new_func
+[MFLOG|0|2025-12-29T03:53:41.574675Z|runtime|19ae3a52-6e1e-4102-9cce-0bee29b0bba1]    return f(get_current_context(), args, kwargs)
+[MFLOG|0|2025-12-29T03:53:41.574707Z|runtime|ce79b7b8-6fbe-4460-aed5-ff045ff6d038]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.574739Z|runtime|78b7bc08-c5b1-4424-96d6-e7ede335c52e]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/cli_components/step_cmd.py", line 171, in step
+[MFLOG|0|2025-12-29T03:53:41.574773Z|runtime|0375a6dd-7765-438f-98d9-1caf6fb1d766]    task.run_step(
+[MFLOG|0|2025-12-29T03:53:41.574804Z|runtime|d9763a01-3a79-41d1-86d4-91dde3ed116a]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 899, in run_step
+[MFLOG|0|2025-12-29T03:53:41.574837Z|runtime|3fd405da-7c6c-4d34-b250-2ffad7373e81]    self._exec_step_function(step_func, orig_step_func)
+[MFLOG|0|2025-12-29T03:53:41.574869Z|runtime|f1829a25-fdf0-432e-addf-8ecda60e31a7]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 147, in _exec_step_function
+[MFLOG|0|2025-12-29T03:53:41.574900Z|runtime|c01399b7-1d62-428e-b81f-3a58ed19662d]    raise raised_exception
+[MFLOG|0|2025-12-29T03:53:41.574933Z|runtime|63f965ae-0dd0-44cf-bd17-b2ea33e7c2d5]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/metaflow/task.py", line 113, in _exec_step_function
+[MFLOG|0|2025-12-29T03:53:41.574964Z|runtime|4718698d-e5ea-49eb-b0aa-9a37e2f1d683]    step_function()
+[MFLOG|0|2025-12-29T03:53:41.574996Z|runtime|42b923fc-b722-472e-909d-e71fd464ee6a]  File "/Users/javedhassansabu/projects/hcl/ml_metaflow/mlflow_models.py", line 48, in train
+[MFLOG|0|2025-12-29T03:53:41.575028Z|runtime|38caa7dd-2c79-45c6-b5e8-7c38a87b095b]    mlflow.log_artifact(self.clafrr.encode("utf-8"), "classification_report.txt")
+[MFLOG|0|2025-12-29T03:53:41.575060Z|runtime|59547038-21a0-4118-a8a9-b3bfa570bed6]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/mlflow/tracking/fluent.py", line 1530, in log_artifact
+[MFLOG|0|2025-12-29T03:53:41.575091Z|runtime|de7d7e84-3a93-48fb-a72c-817f5bde7364]    MlflowClient().log_artifact(run_id, local_path, artifact_path)
+[MFLOG|0|2025-12-29T03:53:41.575122Z|runtime|649e3c79-df7e-48d6-9d46-e8a415aeb385]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/mlflow/tracking/client.py", line 2581, in log_artifact
+[MFLOG|0|2025-12-29T03:53:41.575152Z|runtime|139ca0ab-0297-4d82-b417-6fe39bac6e24]    self._tracking_client.log_artifact(run_id, local_path, artifact_path)
+[MFLOG|0|2025-12-29T03:53:41.575183Z|runtime|25fc1a00-9b81-46ff-8f95-b11a8a408763]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/mlflow/tracking/_tracking_service/client.py", line 675, in log_artifact
+[MFLOG|0|2025-12-29T03:53:41.575219Z|runtime|4aa8097b-2b30-4621-a26f-07fba28c3abf]    artifact_repo.log_artifact(local_path, artifact_path)
+[MFLOG|0|2025-12-29T03:53:41.575249Z|runtime|25dd6309-4b00-400a-b9bb-7c9a6be5a78d]  File "/Users/javedhassansabu/projects/hcl/.venv/lib/python3.12/site-packages/mlflow/store/artifact/local_artifact_repo.py", line 48, in log_artifact
+[MFLOG|0|2025-12-29T03:53:41.575280Z|runtime|d7fc49bd-8556-4735-aef1-376a9a00f343]    shutil.copy2(local_file, os.path.join(artifact_dir, os.path.basename(local_file)))
+[MFLOG|0|2025-12-29T03:53:41.575311Z|runtime|4e0bd0f8-3929-4713-8f44-3ba3bea4688a]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[MFLOG|0|2025-12-29T03:53:41.575343Z|runtime|40fd0fcd-e147-462c-a7ed-d700bb25a419]  File "<frozen posixpath>", line 90, in join
+[MFLOG|0|2025-12-29T03:53:41.575374Z|runtime|1123f4c8-1159-4602-8b92-906ce0051dee]  File "<frozen genericpath>", line 167, in _check_arg_types
+[MFLOG|0|2025-12-29T03:53:41.575405Z|runtime|84670007-f5f6-4595-965c-b2baee4f76d4]TypeError: Can't mix strings and bytes in path components
+[MFLOG|0|2025-12-29T03:53:41.575438Z|runtime|ff63842d-98af-4691-a5ba-c7b66a5887e0]
+[MFLOG|0|2025-12-29T03:53:41.575914Z|runtime|6236f8f1-fbd8-472f-9777-524627b5ec47]Task failed.

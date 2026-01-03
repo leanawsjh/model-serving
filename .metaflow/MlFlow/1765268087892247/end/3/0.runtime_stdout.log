@@ -1,0 +1,11 @@
+[MFLOG|0|2025-12-09T08:14:52.553242Z|runtime|e2e5e8ad-75ca-4cf9-9aab-ee909695f7f7]accurancy: 1.0
+[MFLOG|0|2025-12-09T08:14:52.553500Z|runtime|2c5a7ef9-7cd8-4e20-8a5b-8594e7704392]classification report:               precision    recall  f1-score   support
+[MFLOG|0|2025-12-09T08:14:52.684203Z|runtime|6e8eb884-864a-4b4c-9373-4a131b818883]
+[MFLOG|0|2025-12-09T08:14:52.684347Z|runtime|3f53d52d-9f24-48c9-a159-67fc242425ea]           0       1.00      1.00      1.00        14
+[MFLOG|0|2025-12-09T08:14:52.684396Z|runtime|eda5a949-7776-441c-b28b-7a77192afd5c]           1       1.00      1.00      1.00        14
+[MFLOG|0|2025-12-09T08:14:52.684437Z|runtime|759871a5-f401-42d1-84b5-1e8281656667]           2       1.00      1.00      1.00         8
+[MFLOG|0|2025-12-09T08:14:52.684471Z|runtime|ec736b3c-c7fd-4ac6-a9d8-84a75c34c5ed]
+[MFLOG|0|2025-12-09T08:14:52.684514Z|runtime|852e3cb2-d8a1-4ecc-a9e6-8377c248c047]    accuracy                           1.00        36
+[MFLOG|0|2025-12-09T08:14:52.684547Z|runtime|f959b62b-f705-425d-9924-d485f853b5b5]   macro avg       1.00      1.00      1.00        36
+[MFLOG|0|2025-12-09T08:14:52.684578Z|runtime|4173bad0-1d8c-443a-8883-a3a9c806cb86]weighted avg       1.00      1.00      1.00        36
+[MFLOG|0|2025-12-09T08:14:52.684615Z|runtime|af09044d-35fa-4ce9-978c-437395797439]

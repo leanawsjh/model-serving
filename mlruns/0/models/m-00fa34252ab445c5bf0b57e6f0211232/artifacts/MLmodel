@@ -1,0 +1,22 @@
+artifact_path: /Users/javedhassansabu/projects/hcl/mlruns/0/models/m-00fa34252ab445c5bf0b57e6f0211232/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.11
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.7.0
+model_id: m-00fa34252ab445c5bf0b57e6f0211232
+model_size_bytes: 433434
+model_uuid: m-00fa34252ab445c5bf0b57e6f0211232
+prompts: null
+run_id: 17a7c42947494c82a0b7f9c99ed4561a
+utc_time_created: '2025-12-29 03:52:16.069033'

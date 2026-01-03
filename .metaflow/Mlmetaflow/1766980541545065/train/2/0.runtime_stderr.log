@@ -1,0 +1,14 @@
+[MFLOG|0|2025-12-29T03:55:45.955012Z|runtime|1268cc93-7700-4729-8f40-abf0625be1d1]2025/12/29 09:25:45 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-29T03:55:45.955751Z|runtime|e66c9951-7b7b-4e9c-a235-40dcf662cc7c]2025/12/29 09:25:45 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-29T03:55:45.958144Z|runtime|c84456fd-fd6d-432f-80e6-c60dcdcbb31b]2025/12/29 09:25:45 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:55:45.958219Z|runtime|ad1bebfe-1030-47f9-8c98-64bf847e37b4]2025/12/29 09:25:45 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:55:46.009428Z|runtime|2738ee98-710f-4d24-a39d-2f2c4844c054]2025/12/29 09:25:46 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:55:46.009603Z|runtime|80c74538-69f6-4f89-b1bb-c64718fe17c3]2025/12/29 09:25:46 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:55:46.611925Z|runtime|727012d7-5d13-4c70-9e50-eff5a751c27b]2025/12/29 09:25:46 WARNING mlflow.models.model: `artifact_path` is deprecated. Please use `name` instead.
+[MFLOG|0|2025-12-29T03:55:49.197481Z|runtime|eb820efd-0d43-437b-8a55-6f84a9379539]2025/12/29 09:25:49 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+[MFLOG|0|2025-12-29T03:55:49.221669Z|runtime|3eaa5fe3-cedb-432d-b3c9-a10dbb80a160]2025/12/29 09:25:49 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-29T03:55:49.222102Z|runtime|9d4998b9-c7a2-41dc-898a-891806bcb410]2025/12/29 09:25:49 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-29T03:55:49.223403Z|runtime|702d1b62-3781-4161-a477-81edd9e4d946]2025/12/29 09:25:49 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-29T03:55:49.223455Z|runtime|59d0eb8e-f957-4dc1-a543-fe1ae580227a]2025/12/29 09:25:49 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-29T03:55:49.243670Z|runtime|6ab23501-d12d-4c1b-9dd2-dba1c97d8f12]Registered model 'BreastCancerClassifier' already exists. Creating a new version of this model...
+[MFLOG|0|2025-12-29T03:55:49.250861Z|runtime|7b6d4908-e604-47af-9a64-48fde6a8d5c5]Created version '3' of model 'BreastCancerClassifier'.

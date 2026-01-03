@@ -1,0 +1,6 @@
+[MFLOG|0|2025-12-09T15:34:35.513492Z|runtime|727651bc-f5e7-4904-b84b-fd1c4ba9dc72]2025/12/09 21:04:35 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+[MFLOG|0|2025-12-09T15:34:35.514400Z|runtime|0911e8e8-92ab-46e2-be7e-670d2e4c1e43]2025/12/09 21:04:35 INFO mlflow.store.db.utils: Updating database tables
+[MFLOG|0|2025-12-09T15:34:35.516287Z|runtime|ec0f70af-a4e3-439b-bc39-a983dcb813af]2025/12/09 21:04:35 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-09T15:34:35.516354Z|runtime|5f982e17-feff-4720-a5b9-d098669860ea]2025/12/09 21:04:35 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[MFLOG|0|2025-12-09T15:34:35.561340Z|runtime|bde20883-7b13-49a9-837e-6c0fcaf9f73f]2025/12/09 21:04:35 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+[MFLOG|0|2025-12-09T15:34:35.561489Z|runtime|f0edacd0-8767-498b-bab9-2d3ae77fab6d]2025/12/09 21:04:35 INFO alembic.runtime.migration: Will assume non-transactional DDL.
