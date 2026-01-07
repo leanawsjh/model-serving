@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=61.0", "build>=1.0"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "hcl"
 version = "0.1.0"
@@ -5,7 +9,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "hcl[core,serving,testing]",
+    "hcl[core,serving,testing,dev]",
 ]
 
 [project.optional-dependencies]
@@ -15,6 +19,7 @@ core = [
     "scikit-learn>=1.7.2",
     "seaborn>=0.13.2",
     "numpy>=1.26.4",
+    "requests>=2.31.0",
 ]
 serving = [
     "flask>=3.0.3",
@@ -23,12 +28,12 @@ serving = [
 testing = [
     "pytest>=8.2.2",
 ]
+dev = [
+    "ruff>=0.5.2",
+    "mypy>=1.10.1",
+    "jupyter>=1.1.1",
+]
 
-[tool.uv.dev.dependencies]
-ruff = ">=0.5.2"
-mypy = ">=1.10.1"
-jupyter = ">=1.1.1"
+[tool.setuptools]
+packages = ["ml_metaflow"]
 
-[build-system]
-requires = ["setuptools>=61.0", "build>=1.0"]
-build-backend = "setuptools.build_meta"
